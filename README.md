@@ -19,16 +19,19 @@ A web-based Mart Inventory Management System to manage products and their prices
 
 ## 📁 Project Setup
 
+## 🚀 Getting Started
+
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/USERNAME/Mart-Product-Price-Management-System
+.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd <project-folder>
+cd REPOSITORY-Mart-Product-Price-Management-System
 ```
 
 ### 3. Install dependencies
